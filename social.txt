@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kyle's Social Links</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+
+    <img src="images/profile.jpg" class="profile" alt="Profile">
+
+    <h1>Kyle Mastrili</h1>
+    <p>Follow me on my social media!</p>
+
+    <a href="https://facebook.com/kylemastril/ target="_blank" class="link">
+        <img src="images/facebook.png" alt="Facebook">
+        <span>Facebook</span>
+    </a>
+
+    <a href="https://instagram.com/kyle_mastrili/" target="_blank" class="link">
+        <img src="images/instagram.png" alt="Instagram">
+        <span>Instagram</span>
+    </a>
+
+    <a href="https://tiktok.com/@shooterlaw" target="_blank" class="link">
+        <img src="images/tiktok.png" alt="TikTok">
+        <span>TikTok</span>
+    </a>
+
+    <a href="https://discord.gg/nAagpPjWP" target="_blank" class="link">
+        <img src="images/discord.png" alt="Discord">
+        <span>Discord</span>
+    </a>
+
+</div>
+
+</body>
+</html>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.card{
+    width:360px;
+    background:rgba(255,255,255,.1);
+    backdrop-filter:blur(15px);
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 15px 30px rgba(0,0,0,.3);
+}
+
+.profile{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid white;
+    margin-bottom:15px;
+}
+
+h1{
+    color:white;
+    margin-bottom:8px;
+}
+
+p{
+    color:#ddd;
+    margin-bottom:25px;
+}
+
+.link{
+    display:flex;
+    align-items:center;
+    text-decoration:none;
+    background:white;
+    color:#111;
+    padding:14px;
+    border-radius:12px;
+    margin:12px 0;
+    transition:.3s;
+}
+
+.link img{
+    width:40px;
+    height:40px;
+    margin-right:15px;
+}
+
+.link span{
+    font-size:18px;
+    font-weight:bold;
+}
+
+.link:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+}
